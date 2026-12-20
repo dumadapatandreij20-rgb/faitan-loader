@@ -1,0 +1,271 @@
+﻿{
+    "status":  {
+                   "state":  "operational",
+                   "note":  "All systems operational — in-match live build verified",
+                   "activeSessions":  1
+               },
+    "releases":  [
+                     {
+                         "id":  "rel-1797777320695",
+                         "version":  "2.1.0",
+                         "channel":  "stable",
+                         "fileName":  "Faitan.exe",
+                         "fileSize":  3863568,
+                         "sha256":  "4842ddcc8cff30c489baeb6811807f4978a5e6abdde65ace1f8919af44c2fcf2",
+                         "changelog":  "",
+                         "isMandatory":  false,
+                         "isActiveLatest":  true,
+                         "downloadCount":  1,
+                         "createdAt":  "2026-12-20T14:35:20.7039952Z"
+                     },
+                     {
+                         "id":  "rel-1797773124111",
+                         "version":  "2.1.0",
+                         "channel":  "stable",
+                         "fileName":  "Faitan.exe",
+                         "fileSize":  3863568,
+                         "sha256":  "4842ddcc8cff30c489baeb6811807f4978a5e6abdde65ace1f8919af44c2fcf2",
+                         "changelog":  "- Full in-match map entity pointer decoding (ClientApp + 0xFC0)\n- Direct CameraBase ViewProj matrix projection for all camera angles\n- Combatant classification (players \u0026 bots), vehicle offset tracking \u0026 teammate filter\n- Live HP, name, and dead-state read from entity dictionary\n- Click-through WS_EX_NOACTIVATE overlay with stream-proof mode",
+                         "isMandatory":  false,
+                         "isActiveLatest":  false,
+                         "downloadCount":  1,
+                         "createdAt":  "2026-12-20T13:25:24.1182500Z"
+                     },
+                     {
+                         "id":  "rel-210",
+                         "version":  "2.1.0",
+                         "channel":  "stable",
+                         "fileName":  "Faitan.exe",
+                         "fileSize":  3824667,
+                         "sha256":  "084ac05190e1e9a9cfc4f73295e0f33042d3a831c84891a49fe2ba0671848633",
+                         "changelog":  "- Full in-match map entity pointer decoding (ClientApp + 0xFC0)\n- Direct CameraBase ViewProj matrix projection for all camera angles\n- Combatant classification (players \u0026 bots), vehicle offset tracking \u0026 teammate filter\n- Live HP, name, and dead-state read from entity dictionary\n- Click-through WS_EX_NOACTIVATE overlay with stream-proof mode",
+                         "isMandatory":  false,
+                         "isActiveLatest":  false,
+                         "downloadCount":  1,
+                         "createdAt":  "2026-12-20T12:47:25.3245924Z"
+                     }
+                 ],
+    "users":  [
+                  {
+                      "username":  "admin",
+                      "role":  "admin",
+                      "passwordHash":  "sha256:90283436d41d44c787d42a3e34f472ec:89006ecb12bf0acb6eefeca545cb2739dd7cb12570022228732f1e8955ce21cc",
+                      "suspended":  false,
+                      "config":  {
+
+                                 },
+                      "createdAt":  "2026-12-20T12:47:25.3245924Z"
+                  }
+              ],
+    "licenses":  [
+                     {
+                         "id":  "lic-1797777372000-0",
+                         "key":  "FAITAN-2DC7-9D45-027B",
+                         "tier":  "Standard",
+                         "durationDays":  30,
+                         "status":  "active",
+                         "ownerUsername":  null,
+                         "expiresAt":  "2027-01-19T14:36:21.5712203Z",
+                         "createdAt":  "2026-12-20T14:36:12.0129171Z",
+                         "hwid":  "A09142DBC84FB3AB"
+                     },
+                     {
+                         "id":  "lic-1797774536627-0",
+                         "key":  "FAITAN-59CD-A745-C601",
+                         "tier":  "Standard",
+                         "durationDays":  1,
+                         "status":  "active",
+                         "ownerUsername":  null,
+                         "expiresAt":  "2026-12-21T13:49:05.0195588Z",
+                         "createdAt":  "2026-12-20T13:48:56.6460875Z",
+                         "hwid":  "A09142DBC84FB3AB"
+                     },
+                     {
+                         "id":  "lic-1797772945557-0",
+                         "key":  "FAITAN-F1D1-404C-6405",
+                         "tier":  "Standard",
+                         "durationDays":  30,
+                         "status":  "revoked",
+                         "ownerUsername":  null,
+                         "expiresAt":  null,
+                         "createdAt":  "2026-12-20T13:22:25.5580247Z"
+                     },
+                     {
+                         "id":  "lic-1797772943995-0",
+                         "key":  "FAITAN-6F64-79E4-FB7B",
+                         "tier":  "Standard",
+                         "durationDays":  30,
+                         "status":  "unused",
+                         "ownerUsername":  null,
+                         "expiresAt":  null,
+                         "createdAt":  "2026-12-20T13:22:23.9954828Z"
+                     },
+                     {
+                         "id":  "lic-1797772748992-0",
+                         "key":  "FAITAN-DC4C-C820-D9F9",
+                         "tier":  "Standard",
+                         "durationDays":  30,
+                         "status":  "unused",
+                         "ownerUsername":  null,
+                         "expiresAt":  null,
+                         "createdAt":  "2026-12-20T13:19:09.0098065Z"
+                     },
+                     {
+                         "id":  "lic-1",
+                         "key":  "FAITAN-VIP1-2026-DEMO",
+                         "tier":  "VIP",
+                         "durationDays":  30,
+                         "status":  "unused",
+                         "ownerUsername":  null,
+                         "expiresAt":  null,
+                         "createdAt":  "2026-12-20T12:47:25.3245924Z"
+                     },
+                     {
+                         "id":  "lic-2",
+                         "key":  "FAITAN-LIFE-2026-DEMO",
+                         "tier":  "Lifetime",
+                         "durationDays":  3650,
+                         "status":  "unused",
+                         "ownerUsername":  null,
+                         "expiresAt":  null,
+                         "createdAt":  "2026-12-20T12:47:25.3245924Z"
+                     }
+                 ],
+    "resetCodes":  [
+
+                   ],
+    "logs":  [
+                 {
+                     "time":  "2026-12-20T14:44:47.9998901Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-59CD-A745-C601",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T14:36:21.5963234Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-2DC7-9D45-027B",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T14:36:12.0149158Z",
+                     "event":  "GEN_KEY",
+                     "actor":  "admin",
+                     "detail":  "Generated 1 Standard key(s)"
+                 },
+                 {
+                     "time":  "2026-12-20T14:35:44.4453150Z",
+                     "event":  "DOWNLOAD",
+                     "actor":  "admin",
+                     "detail":  "Downloaded Faitan.exe"
+                 },
+                 {
+                     "time":  "2026-12-20T14:35:20.7115107Z",
+                     "event":  "PUBLISH_RELEASE",
+                     "actor":  "admin",
+                     "detail":  "Published v2.1.0"
+                 },
+                 {
+                     "time":  "2026-12-20T14:34:53.2561721Z",
+                     "event":  "DOWNLOAD",
+                     "actor":  "admin",
+                     "detail":  "Downloaded Faitan.exe"
+                 },
+                 {
+                     "time":  "2026-12-20T14:07:19.7683961Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-59CD-A745-C601",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:55:40.0585480Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-59CD-A745-C601",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:55:11.9012561Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-59CD-A745-C601",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:50:00.2264056Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-59CD-A745-C601",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:49:05.0470686Z",
+                     "event":  "CLIENT_AUTH",
+                     "actor":  "FAITAN-59CD-A745-C601",
+                     "detail":  "Loader authenticated (Standard)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:48:56.6701384Z",
+                     "event":  "GEN_KEY",
+                     "actor":  "admin",
+                     "detail":  "Generated 1 Standard key(s)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:25:24.1192525Z",
+                     "event":  "PUBLISH_RELEASE",
+                     "actor":  "admin",
+                     "detail":  "Published v2.1.0"
+                 },
+                 {
+                     "time":  "2026-12-20T13:24:57.2242927Z",
+                     "event":  "LICENSE_UPDATE",
+                     "actor":  "admin",
+                     "detail":  "FAITAN-F1D1-404C-6405 -\u003e revoked"
+                 },
+                 {
+                     "time":  "2026-12-20T13:22:25.5580247Z",
+                     "event":  "GEN_KEY",
+                     "actor":  "admin",
+                     "detail":  "Generated 1 Standard key(s)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:22:23.9964770Z",
+                     "event":  "GEN_KEY",
+                     "actor":  "admin",
+                     "detail":  "Generated 1 Standard key(s)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:20:09.4577839Z",
+                     "event":  "DOWNLOAD",
+                     "actor":  "admin",
+                     "detail":  "Downloaded Faitan.exe"
+                 },
+                 {
+                     "time":  "2026-12-20T13:20:02.3694926Z",
+                     "event":  "PASSWORD_CHANGE",
+                     "actor":  "admin",
+                     "detail":  "Updated own password."
+                 },
+                 {
+                     "time":  "2026-12-20T13:19:09.0148464Z",
+                     "event":  "GEN_KEY",
+                     "actor":  "admin",
+                     "detail":  "Generated 1 Standard key(s)"
+                 },
+                 {
+                     "time":  "2026-12-20T13:18:05.7193684Z",
+                     "event":  "LOGIN",
+                     "actor":  "admin",
+                     "detail":  "Signed in (admin)"
+                 },
+                 {
+                     "time":  "2026-12-20T12:47:37.2179104Z",
+                     "event":  "LOGIN",
+                     "actor":  "admin",
+                     "detail":  "Signed in (admin)"
+                 },
+                 {
+                     "time":  "2026-12-20T12:47:25.3245924Z",
+                     "event":  "SYSTEM_INIT",
+                     "actor":  "system",
+                     "detail":  "FAITAN local platform initialized."
+                 }
+             ]
+}
